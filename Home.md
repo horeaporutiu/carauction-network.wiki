@@ -23,11 +23,9 @@ Horea Porutiu
 https://github.com/horeaporutiu/carauction-network
 
 # Demo
-
-* link to demo video
+https://www.youtube.com/watch?v=Gz5ePIEh-3w
 
 # Video
-https://www.youtube.com/watch?v=Gz5ePIEh-3w
 
 # Overview
 
