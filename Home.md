@@ -64,7 +64,7 @@ Authority
 
 # Blog
 
-* link to blog - WIP
+https://medium.com/@horeaporutiu/hello-world-with-hyperledger-fabric-node-sdk-ibm-blockchain-starter-plan-310cb0ab51ca
 
 # Links
 
